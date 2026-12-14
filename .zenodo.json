@@ -1,0 +1,45 @@
+{
+  "title": "Code and data for: Simulation of ⁶Be, ⁸He and ¹⁸O in Noisy Digital Quantum Hardware",
+  "upload_type": "software",
+  "description": "<p>Code, hardware execution results and analysis notebooks supporting the article <i>Simulation of <sup>6</sup>Be, <sup>8</sup>He and <sup>18</sup>O in Noisy Digital Quantum Hardware</i>. Ground states of these nuclei in the nuclear shell model are prepared with a hard-core boson (seniority-zero) encoding and ADAPT-VQE, and run with error mitigation on the IonQ Forte and CESGA Qmio quantum computers.</p><p>The repository contains the scripts used to build the Hamiltonians and circuits, the raw and processed outcomes of the hardware executions, and the notebooks that reproduce the figures and tables of the article.</p>",
+  "creators": [
+    {
+      "name": "Morón, Arnau",
+      "affiliation": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
+    },
+    {
+      "name": "Costa, Emanuele",
+      "affiliation": "Barcelona Supercomputing Center (BSC)"
+    },
+    {
+      "name": "Ainaud-Fondevila, Joan",
+      "affiliation": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
+    },
+    {
+      "name": "Gallego-Lizarribar, Kerman",
+      "affiliation": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
+    },
+    {
+      "name": "Menéndez, Javier",
+      "affiliation": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
+    },
+    {
+      "name": "Rios, Arnau",
+      "affiliation": "Departament de Física Quàntica i Astrofísica and Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "nuclear shell model",
+    "quantum computing",
+    "ADAPT-VQE",
+    "hard-core bosons",
+    "seniority zero",
+    "error mitigation",
+    "NISQ",
+    "IonQ",
+    "Qmio"
+  ],
+  "notes": "Acknowledgements: This work has been financially supported by the Ministry of Economic Affairs and Digital Transformation of the Spanish Government through the QUANTUM ENIA project call – Quantum Spain project, and by the European Union through the Recovery, Transformation and Resilience Plan – NextGenerationEU within the framework of the Digital Spain 2026 Agenda; and by MCIN/AEI/10.13039/501100011033 from the following grants: PID2023-147112NB-C22 and CEX2024-001451-M to the “Unit of Excellence María de Maeztu 2025-2031” award to the Institute of Cosmos Sciences. Additional support is provided by the Generalitat de Catalunya (AGAUR) through grant 2025 SGR 00478. E.C. acknowledges funding by the European Union, supported by the EuroHPC Joint Undertaking and its members under the Grant Agreement Nº 101159808, including top-up funding by the Ministry for Digital Transformation and the Civil Service of the Spanish Government. The authors thankfully acknowledge the computer resources at Qmio and technical support provided by CESGA (FI-2026-2-0062). This research project was made possible through the access granted by the Galician Supercomputing Center (CESGA) to its Qmio quantum computing infrastructure with funding from the European Union, through the Operational Programme Galicia 2014-2020 of ERDF_REACT EU, as part of the European Union's response to the COVID-19 pandemic. The authors thankfully acknowledge the computer resources provided by IonQ."
+}
