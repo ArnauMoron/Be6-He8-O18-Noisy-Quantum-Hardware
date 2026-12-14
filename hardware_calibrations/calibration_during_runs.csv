@@ -1,0 +1,20 @@
+device,run,metric,run_dates,in_effect,mean_pm7d,std_pm7d,n_pm7d,mean_pm14d,std_pm14d,n_pm14d
+qpu.forte-1,Be6_IonQ,error_1q_percent,2026-01-17,0.02,0.02,0.0,15,0.02,0.0,27
+qpu.forte-1,Be6_IonQ,error_2q_percent,2026-01-17,0.51,0.538,0.1697,15,0.5365,0.1475,26
+qpu.forte-1,Be6_IonQ,error_SPAM_percent,2026-01-17,0.37,0.3673,0.0133,15,0.3759,0.0217,27
+qpu.forte-enterprise-1,O18_IonQ (L = 1-4),error_1q_percent,2026-10-10 2026-10-11,0.035,0.0256,0.0063,16,0.0254,0.0059,24
+qpu.forte-enterprise-1,O18_IonQ (L = 1-4),error_2q_percent,2026-10-10 2026-10-11,0.875,0.81,0.1056,16,0.8417,0.2589,24
+qpu.forte-enterprise-1,O18_IonQ (L = 1-4),error_SPAM_percent,2026-10-10 2026-10-11,0.385,0.4113,0.0359,16,0.4121,0.0488,24
+qpu.forte-enterprise-1,O18_IonQ (L = 5),error_1q_percent,2026-11-22,0.02,0.02,0.0,7,0.02,0.0,7
+qpu.forte-enterprise-1,O18_IonQ (L = 5),error_2q_percent,2026-11-22,1.06,1.205,0.1202,10,1.1845,0.1327,11
+qpu.forte-enterprise-1,O18_IonQ (L = 5),error_SPAM_percent,2026-11-22,0.39,0.3933,0.0103,6,0.3933,0.0103,6
+qmio,Be6_Qmio,T1_us,2026-01-28,51.303,53.1574,2.0029,11,53.2898,2.5537,21
+qmio,Be6_Qmio,T2_us,2026-01-28,66.156,73.261,7.9496,11,75.0655,6.5845,21
+qmio,Be6_Qmio,error_1q_percent,2026-01-28,0.2015,0.1914,0.0206,11,0.1921,0.0191,21
+qmio,Be6_Qmio,error_2q_percent,2026-01-28,3.226,3.2661,0.1906,11,3.3826,0.3293,21
+qmio,Be6_Qmio,error_SPAM_percent,2026-01-28,12.04,11.5,0.524,11,11.1864,0.5177,21
+qmio,He8_Qmio,T1_us,2026-02-17,56.58,53.1048,2.6014,11,53.2428,2.494,21
+qmio,He8_Qmio,T2_us,2026-02-17,69.314,72.0218,4.2088,11,73.805,6.4204,21
+qmio,He8_Qmio,error_1q_percent,2026-02-17,0.146,0.1675,0.0229,11,0.1676,0.0177,21
+qmio,He8_Qmio,error_2q_percent,2026-02-17,3.8585,3.5221,0.3222,11,3.3809,0.3194,21
+qmio,He8_Qmio,error_SPAM_percent,2026-02-17,11.055,10.9905,0.2932,11,11.0707,0.3018,21

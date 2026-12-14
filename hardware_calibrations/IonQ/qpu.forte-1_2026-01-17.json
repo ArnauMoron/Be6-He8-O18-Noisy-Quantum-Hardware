@@ -1,0 +1,27 @@
+{
+ "id": "e7140931-39d6-4e63-b1a1-d9ca79b38276",
+ "date": "2026-01-17T00:00:00Z",
+ "backend": "qpu.forte-1",
+ "qubits": 36,
+ "fidelity": {
+  "spam": {
+   "median": 0.9963
+  },
+  "1q": {
+   "median": 0.9998,
+   "stderr": 0
+  },
+  "2q": {
+   "median": 0.9949,
+   "stderr": 0
+  }
+ },
+ "timing": {
+  "readout": 0.00015,
+  "reset": 5e-05,
+  "1q": 0.00013,
+  "2q": 0.00097,
+  "t1": 100,
+  "t2": 1
+ }
+}

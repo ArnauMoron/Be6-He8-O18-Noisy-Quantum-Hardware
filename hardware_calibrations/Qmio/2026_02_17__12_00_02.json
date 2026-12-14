@@ -1,0 +1,1000 @@
+{
+   "Qubits": {
+      "q[0]": {
+         "T1 (s)": 2.9584e-05,
+         "T2 (s)": 0.00013532,
+         "Drive Frequency (Hz)": 4361400000.0,
+         "Measuring frequency (Hz)": 10276000000.0,
+         "Readout duration (s)": 2.8599e-06,
+         "Readout fidelity (RB)": 0.8611,
+         "Fidelity readout": 0.8611,
+         "T1 error (s)": 1.2881e-06,
+         "T2 error (s)": 4.5771e-05
+      },
+      "q[1]": {
+         "T1 (s)": 6.1956e-05,
+         "T2 (s)": 8.0052e-05,
+         "Drive Frequency (Hz)": 4247000000.0,
+         "Measuring frequency (Hz)": 9652600000.0,
+         "Readout duration (s)": 5.7492e-06,
+         "Readout fidelity (RB)": 0.9249,
+         "Fidelity readout": 0.9249,
+         "T1 error (s)": 6.4068e-06,
+         "T2 error (s)": 1.7959e-05
+      },
+      "q[2]": {
+         "T1 (s)": 7.1157e-05,
+         "T2 (s)": 0.00010088,
+         "Drive Frequency (Hz)": 4352200000.0,
+         "Measuring frequency (Hz)": 10077000000.0,
+         "Readout duration (s)": 1.0354e-05,
+         "Readout fidelity (RB)": 0.8738,
+         "Fidelity readout": 0.8738,
+         "T1 error (s)": 9.056e-06,
+         "T2 error (s)": 3.1492e-05
+      },
+      "q[3]": {
+         "T1 (s)": 4.6327e-05,
+         "T2 (s)": 8.4004e-05,
+         "Drive Frequency (Hz)": 4199700000.0,
+         "Measuring frequency (Hz)": 9851300000.0,
+         "Readout duration (s)": 5.6687e-06,
+         "Readout fidelity (RB)": 0.9174,
+         "Fidelity readout": 0.9174,
+         "T1 error (s)": 3.2008e-06,
+         "T2 error (s)": 1.5805e-05
+      },
+      "q[4]": {
+         "T1 (s)": 5.0225e-05,
+         "T2 (s)": 5.5687e-05,
+         "Drive Frequency (Hz)": 4322900000.0,
+         "Measuring frequency (Hz)": 9645100000.0,
+         "Readout duration (s)": 5.977e-06,
+         "Readout fidelity (RB)": 0.6817,
+         "Fidelity readout": 0.6817,
+         "T1 error (s)": 5.097e-06,
+         "T2 error (s)": 1.5996e-05
+      },
+      "q[5]": {
+         "T1 (s)": 5.7175e-05,
+         "T2 (s)": 3.8205e-05,
+         "Drive Frequency (Hz)": 4373400000.0,
+         "Measuring frequency (Hz)": 9848300000.0,
+         "Readout duration (s)": 1.6e-05,
+         "Readout fidelity (RB)": 0.885,
+         "Fidelity readout": 0.885,
+         "T1 error (s)": 4.3575e-06,
+         "T2 error (s)": 2.966e-06
+      },
+      "q[6]": {
+         "T1 (s)": 8.8593e-05,
+         "T2 (s)": 8.0537e-05,
+         "Drive Frequency (Hz)": 4391400000.0,
+         "Measuring frequency (Hz)": 10271000000.0,
+         "Readout duration (s)": 6.1752e-06,
+         "Readout fidelity (RB)": 0.9203,
+         "Fidelity readout": 0.9203,
+         "T1 error (s)": 1.2281e-05,
+         "T2 error (s)": 1.4949e-05
+      },
+      "q[7]": {
+         "T1 (s)": 4.4502e-05,
+         "T2 (s)": 4.8478e-05,
+         "Drive Frequency (Hz)": 4405500000.0,
+         "Measuring frequency (Hz)": 9849800000.0,
+         "Readout duration (s)": 1.2e-05,
+         "Readout fidelity (RB)": 0.8268,
+         "Fidelity readout": 0.8268,
+         "T1 error (s)": 4.2265e-06,
+         "T2 error (s)": 1.021e-05
+      },
+      "q[8]": {
+         "T1 (s)": 4.9648e-05,
+         "T2 (s)": 8.2372e-05,
+         "Drive Frequency (Hz)": 4373100000.0,
+         "Measuring frequency (Hz)": 9646800000.0,
+         "Readout duration (s)": 8.2e-06,
+         "Readout fidelity (RB)": 0.9077,
+         "Fidelity readout": 0.9077,
+         "T1 error (s)": 3.3649e-06,
+         "T2 error (s)": 1.7495e-05
+      },
+      "q[9]": {
+         "T1 (s)": 5.7438e-05,
+         "T2 (s)": 6.717e-05,
+         "Drive Frequency (Hz)": 4267100000.0,
+         "Measuring frequency (Hz)": 9851300000.0,
+         "Readout duration (s)": 1.0676e-05,
+         "Readout fidelity (RB)": 0.8677,
+         "Fidelity readout": 0.8677,
+         "T1 error (s)": 4.5525e-06,
+         "T2 error (s)": 1.2093e-05
+      },
+      "q[10]": {
+         "T1 (s)": 5.6868e-05,
+         "T2 (s)": 5.0667e-05,
+         "Drive Frequency (Hz)": 4394100000.0,
+         "Measuring frequency (Hz)": 10078000000.0,
+         "Readout duration (s)": 7.9825e-06,
+         "Readout fidelity (RB)": 0.8919,
+         "Fidelity readout": 0.8919,
+         "T1 error (s)": 5.1668e-06,
+         "T2 error (s)": 9.1435e-06
+      },
+      "q[11]": {
+         "T1 (s)": 7.143e-05,
+         "T2 (s)": 8.8054e-05,
+         "Drive Frequency (Hz)": 4227600000.0,
+         "Measuring frequency (Hz)": 10286000000.0,
+         "Readout duration (s)": 1.2e-05,
+         "Readout fidelity (RB)": 0.9322,
+         "Fidelity readout": 0.9322,
+         "T1 error (s)": 6.7676e-06,
+         "T2 error (s)": 2.1479e-05
+      },
+      "q[12]": {
+         "T1 (s)": 4.2616e-05,
+         "T2 (s)": 5.0306e-05,
+         "Drive Frequency (Hz)": 4341700000.0,
+         "Measuring frequency (Hz)": 9644100000.0,
+         "Readout duration (s)": 9.1887e-06,
+         "Readout fidelity (RB)": 0.8986,
+         "Fidelity readout": 0.8986,
+         "T1 error (s)": 2.875e-06,
+         "T2 error (s)": 9.8839e-06
+      },
+      "q[13]": {
+         "T1 (s)": 4.2111e-05,
+         "T2 (s)": 5.1678e-05,
+         "Drive Frequency (Hz)": 4265200000.0,
+         "Measuring frequency (Hz)": 10072000000.0,
+         "Readout duration (s)": 5.3809e-06,
+         "Readout fidelity (RB)": 0.8866,
+         "Fidelity readout": 0.8866,
+         "T1 error (s)": 3.4998e-06,
+         "T2 error (s)": 8.3759e-06
+      },
+      "q[14]": {
+         "T1 (s)": 3.1605e-05,
+         "T2 (s)": 4.2975e-05,
+         "Drive Frequency (Hz)": 4384300000.0,
+         "Measuring frequency (Hz)": 10268000000.0,
+         "Readout duration (s)": 5.968e-06,
+         "Readout fidelity (RB)": 0.6624,
+         "Fidelity readout": 0.6624,
+         "T1 error (s)": 2.7465e-06,
+         "T2 error (s)": 7.2604e-06
+      },
+      "q[15]": {
+         "T1 (s)": 9.6758e-05,
+         "T2 (s)": 1e-15,
+         "Drive Frequency (Hz)": 4382900000.0,
+         "Measuring frequency (Hz)": 9852800000.0,
+         "Readout duration (s)": 1.4604e-05,
+         "Readout fidelity (RB)": 0.8668,
+         "Fidelity readout": 0.8668,
+         "T1 error (s)": 1.9434e-05,
+         "T2 error (s)": 0.0
+      },
+      "q[16]": {
+         "T1 (s)": 6.3816e-05,
+         "T2 (s)": 1e-15,
+         "Drive Frequency (Hz)": 4359700000.0,
+         "Measuring frequency (Hz)": 9653500000.0,
+         "Readout duration (s)": 1.3455e-05,
+         "Readout fidelity (RB)": 0.9074,
+         "Fidelity readout": 0.9074,
+         "T1 error (s)": 5.7008e-06,
+         "T2 error (s)": 0.0
+      },
+      "q[17]": {
+         "T1 (s)": 3.7719e-05,
+         "T2 (s)": 7.8176e-05,
+         "Drive Frequency (Hz)": 4301200000.0,
+         "Measuring frequency (Hz)": 10284000000.0,
+         "Readout duration (s)": 4.9434e-06,
+         "Readout fidelity (RB)": 0.9434,
+         "Fidelity readout": 0.9434,
+         "T1 error (s)": 2.27e-06,
+         "T2 error (s)": 1.6377e-05
+      },
+      "q[18]": {
+         "T1 (s)": 3.1637e-05,
+         "T2 (s)": 1e-15,
+         "Drive Frequency (Hz)": 4275800000.0,
+         "Measuring frequency (Hz)": 9854900000.0,
+         "Readout duration (s)": 1.8e-05,
+         "Readout fidelity (RB)": 0.7518,
+         "Fidelity readout": 0.7518,
+         "T1 error (s)": 3.6972e-06,
+         "T2 error (s)": 0.0
+      },
+      "q[19]": {
+         "T1 (s)": 7.0553e-05,
+         "T2 (s)": 0.00018834,
+         "Drive Frequency (Hz)": 4293600000.0,
+         "Measuring frequency (Hz)": 10065000000.0,
+         "Readout duration (s)": 1.2633e-05,
+         "Readout fidelity (RB)": 0.7966,
+         "Fidelity readout": 0.7966,
+         "T1 error (s)": 9.5798e-06,
+         "T2 error (s)": 0.00010672
+      },
+      "q[20]": {
+         "T1 (s)": 5.2589e-05,
+         "T2 (s)": 6.4741e-05,
+         "Drive Frequency (Hz)": 4237200000.0,
+         "Measuring frequency (Hz)": 10279000000.0,
+         "Readout duration (s)": 4.9895e-06,
+         "Readout fidelity (RB)": 0.9419,
+         "Fidelity readout": 0.9419,
+         "T1 error (s)": 4.8582e-06,
+         "T2 error (s)": 9.7681e-06
+      },
+      "q[21]": {
+         "T1 (s)": 5.6292e-05,
+         "T2 (s)": 0.00010024,
+         "Drive Frequency (Hz)": 4303100000.0,
+         "Measuring frequency (Hz)": 9637100000.0,
+         "Readout duration (s)": 6.981e-06,
+         "Readout fidelity (RB)": 0.9219,
+         "Fidelity readout": 0.9219,
+         "T1 error (s)": 3.1758e-06,
+         "T2 error (s)": 2.4759e-05
+      },
+      "q[22]": {
+         "T1 (s)": 4.4484e-05,
+         "T2 (s)": 3.0836e-05,
+         "Drive Frequency (Hz)": 4301700000.0,
+         "Measuring frequency (Hz)": 10067000000.0,
+         "Readout duration (s)": 4.955e-06,
+         "Readout fidelity (RB)": 0.9356,
+         "Fidelity readout": 0.9356,
+         "T1 error (s)": 2.5057e-06,
+         "T2 error (s)": 1.8118e-06
+      },
+      "q[23]": {
+         "T1 (s)": 4.1312e-05,
+         "T2 (s)": 7.9561e-05,
+         "Drive Frequency (Hz)": 4382400000.0,
+         "Measuring frequency (Hz)": 10260000000.0,
+         "Readout duration (s)": 9.1221e-06,
+         "Readout fidelity (RB)": 0.8926,
+         "Fidelity readout": 0.8926,
+         "T1 error (s)": 2.0109e-06,
+         "T2 error (s)": 1.3739e-05
+      },
+      "q[24]": {
+         "T1 (s)": 6.1434e-05,
+         "T2 (s)": 5.4141e-05,
+         "Drive Frequency (Hz)": 4375400000.0,
+         "Measuring frequency (Hz)": 9844200000.0,
+         "Readout duration (s)": 1.0055e-05,
+         "Readout fidelity (RB)": 0.9039,
+         "Fidelity readout": 0.9039,
+         "T1 error (s)": 4.5841e-06,
+         "T2 error (s)": 1.2907e-05
+      },
+      "q[25]": {
+         "T1 (s)": 0.00011765,
+         "T2 (s)": 0.00012392,
+         "Drive Frequency (Hz)": 4425500000.0,
+         "Measuring frequency (Hz)": 10081000000.0,
+         "Readout duration (s)": 1.6e-05,
+         "Readout fidelity (RB)": 0.887,
+         "Fidelity readout": 0.887,
+         "T1 error (s)": 3.0854e-05,
+         "T2 error (s)": 4.0977e-05
+      },
+      "q[26]": {
+         "T1 (s)": 6.1548e-05,
+         "T2 (s)": 8.8105e-05,
+         "Drive Frequency (Hz)": 4336700000.0,
+         "Measuring frequency (Hz)": 9645800000.0,
+         "Readout duration (s)": 1.1919e-05,
+         "Readout fidelity (RB)": 0.8671,
+         "Fidelity readout": 0.8671,
+         "T1 error (s)": 4.4618e-06,
+         "T2 error (s)": 2.1068e-05
+      },
+      "q[27]": {
+         "T1 (s)": 7.8975e-05,
+         "T2 (s)": 0.00011721,
+         "Drive Frequency (Hz)": 4239300000.0,
+         "Measuring frequency (Hz)": 10249000000.0,
+         "Readout duration (s)": 4.8283e-06,
+         "Readout fidelity (RB)": 0.8832,
+         "Fidelity readout": 0.8832,
+         "T1 error (s)": 1.0339e-05,
+         "T2 error (s)": 3.8285e-05
+      },
+      "q[28]": {
+         "T1 (s)": 5.3746e-05,
+         "T2 (s)": 7.4923e-05,
+         "Drive Frequency (Hz)": 4266200000.0,
+         "Measuring frequency (Hz)": 9847300000.0,
+         "Readout duration (s)": 1.2974e-05,
+         "Readout fidelity (RB)": 0.8451,
+         "Fidelity readout": 0.8451,
+         "T1 error (s)": 4.529e-06,
+         "T2 error (s)": 1.526e-05
+      },
+      "q[29]": {
+         "T1 (s)": 5.7855e-05,
+         "T2 (s)": 1e-15,
+         "Drive Frequency (Hz)": 4232700000.0,
+         "Measuring frequency (Hz)": 10057000000.0,
+         "Readout duration (s)": 9.502e-06,
+         "Readout fidelity (RB)": 0.8997,
+         "Fidelity readout": 0.8997,
+         "T1 error (s)": 1.0606e-05,
+         "T2 error (s)": 0.0
+      },
+      "q[30]": {
+         "T1 (s)": 5.7028e-05,
+         "T2 (s)": 5.4577e-05,
+         "Drive Frequency (Hz)": 4273600000.0,
+         "Measuring frequency (Hz)": 10256000000.0,
+         "Readout duration (s)": 9.6286e-06,
+         "Readout fidelity (RB)": 0.8963,
+         "Fidelity readout": 0.8963,
+         "T1 error (s)": 5.617e-06,
+         "T2 error (s)": 1.1952e-05
+      },
+      "q[31]": {
+         "T1 (s)": 5.0635e-05,
+         "T2 (s)": 7.1458e-05,
+         "Drive Frequency (Hz)": 4149900000.0,
+         "Measuring frequency (Hz)": 9625900000.0,
+         "Readout duration (s)": 1.2e-05,
+         "Readout fidelity (RB)": 0.7518,
+         "Fidelity readout": 0.7518,
+         "T1 error (s)": 4.3604e-06,
+         "T2 error (s)": 2.3664e-05
+      }
+   },
+   "Q1Gates": {
+      "q[0]": {
+         "SX": {
+            "Gate duration (s)": 6.4e-08,
+            "Fidelity(RB)": 0.99761,
+            "Fidelity error": 0.00025507
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[1]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99964,
+            "Fidelity error": 0.00032219
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[2]": {
+         "SX": {
+            "Gate duration (s)": 9.6e-08,
+            "Fidelity(RB)": 0.99932,
+            "Fidelity error": 0.00012757
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[3]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.9965,
+            "Fidelity error": 0.00047697
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[4]": {
+         "SX": {
+            "Gate duration (s)": 6.4e-08,
+            "Fidelity(RB)": 0.9989,
+            "Fidelity error": 0.00032034
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[5]": {
+         "SX": {
+            "Gate duration (s)": 9.6e-08,
+            "Fidelity(RB)": 0.99455,
+            "Fidelity error": 0.00033625
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[6]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99754,
+            "Fidelity error": 0.00046813
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[7]": {
+         "SX": {
+            "Gate duration (s)": 1.28e-07,
+            "Fidelity(RB)": 0.99743,
+            "Fidelity error": 0.00019074
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[8]": {
+         "SX": {
+            "Gate duration (s)": 9.6e-08,
+            "Fidelity(RB)": 0.99852,
+            "Fidelity error": 0.00011437
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[9]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 1.0,
+            "Fidelity error": 0.00020309
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[10]": {
+         "SX": {
+            "Gate duration (s)": 1.28e-07,
+            "Fidelity(RB)": 0.99788,
+            "Fidelity error": 0.00024166
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[11]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99936,
+            "Fidelity error": 0.00021831
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[12]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99745,
+            "Fidelity error": 0.00056768
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[13]": {
+         "SX": {
+            "Gate duration (s)": 9.6e-08,
+            "Fidelity(RB)": 0.99917,
+            "Fidelity error": 0.00015619
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[14]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.98857,
+            "Fidelity error": 0.0020822
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[15]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99808,
+            "Fidelity error": 0.00043901
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[16]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.9991,
+            "Fidelity error": 0.00027054
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[17]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 1.0,
+            "Fidelity error": 4.025e-05
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[18]": {
+         "SX": {
+            "Gate duration (s)": 1.28e-07,
+            "Fidelity(RB)": 0.99531,
+            "Fidelity error": 0.00046263
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[19]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99334,
+            "Fidelity error": 0.001078
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[20]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99959,
+            "Fidelity error": 0.00024978
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[21]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99873,
+            "Fidelity error": 0.00026669
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[22]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99928,
+            "Fidelity error": 0.00019878
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[23]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99895,
+            "Fidelity error": 0.00038239
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[24]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99749,
+            "Fidelity error": 0.00027504
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[25]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.9997,
+            "Fidelity error": 0.00050585
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[26]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99546,
+            "Fidelity error": 0.00081337
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[27]": {
+         "SX": {
+            "Gate duration (s)": 9.6e-08,
+            "Fidelity(RB)": 0.99884,
+            "Fidelity error": 0.00015722
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[28]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99697,
+            "Fidelity error": 0.00023354
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[29]": {
+         "SX": {
+            "Gate duration (s)": 6.4e-08,
+            "Fidelity(RB)": 0.99856,
+            "Fidelity error": 0.00025407
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[30]": {
+         "SX": {
+            "Gate duration (s)": 9.6e-08,
+            "Fidelity(RB)": 0.99779,
+            "Fidelity error": 0.00013102
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      },
+      "q[31]": {
+         "SX": {
+            "Gate duration (s)": 3.2e-08,
+            "Fidelity(RB)": 0.99903,
+            "Fidelity error": 0.00099277
+         },
+         "Rz": {
+            "Gate duration (s)": 0,
+            "Fidelity(RB)": 1.0
+         }
+      }
+   },
+   "Q2Gates(RB)": {
+      "0-1": {
+         "ECR": {
+            "Control": 0,
+            "Target": 1,
+            "Duration (s)": 4.16e-07,
+            "Fidelity(RB)": 0.98047,
+            "Fidelity error": 0.00055298
+         }
+      },
+      "2-1": {
+         "ECR": {
+            "Control": 2,
+            "Target": 1,
+            "Duration (s)": 8.48e-07,
+            "Fidelity(RB)": 0.96525,
+            "Fidelity error": 0.0019913
+         }
+      },
+      "2-3": {
+         "ECR": {
+            "Control": 2,
+            "Target": 3,
+            "Duration (s)": 7.68e-07,
+            "Fidelity(RB)": 0.9579,
+            "Fidelity error": 0.0038291
+         }
+      },
+      "4-3": {
+         "ECR": {
+            "Control": 4,
+            "Target": 3,
+            "Duration (s)": 4.16e-07,
+            "Fidelity(RB)": 0.98359,
+            "Fidelity error": 0.0011743
+         }
+      },
+      "5-4": {
+         "ECR": {
+            "Control": 5,
+            "Target": 4,
+            "Duration (s)": 5.44e-07,
+            "Fidelity(RB)": 0.95145,
+            "Fidelity error": 0.0014696
+         }
+      },
+      "6-3": {
+         "ECR": {
+            "Control": 6,
+            "Target": 3,
+            "Duration (s)": 5.92e-07,
+            "Fidelity(RB)": 0.8184,
+            "Fidelity error": 0.25168
+         }
+      },
+      "6-13": {
+         "ECR": {
+            "Control": 6,
+            "Target": 13,
+            "Duration (s)": 3.68e-07,
+            "Fidelity(RB)": 0.97888,
+            "Fidelity error": 0.0010066
+         }
+      },
+      "7-0": {
+         "ECR": {
+            "Control": 7,
+            "Target": 0,
+            "Duration (s)": 5.76e-07,
+            "Fidelity(RB)": 0.93146,
+            "Fidelity error": 0.010782
+         }
+      },
+      "7-10": {
+         "ECR": {
+            "Control": 7,
+            "Target": 10,
+            "Duration (s)": 6.72e-07,
+            "Fidelity(RB)": 0.94155,
+            "Fidelity error": 0.0039016
+         }
+      },
+      "10-11": {
+         "ECR": {
+            "Control": 10,
+            "Target": 11,
+            "Duration (s)": 5.44e-07,
+            "Fidelity(RB)": 1e-10,
+            "Fidelity error": 0.5
+         }
+      },
+      "12-11": {
+         "ECR": {
+            "Control": 12,
+            "Target": 11,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.98851,
+            "Fidelity error": 0.00041874
+         }
+      },
+      "12-13": {
+         "ECR": {
+            "Control": 12,
+            "Target": 13,
+            "Duration (s)": 4.16e-07,
+            "Fidelity(RB)": 0.98398,
+            "Fidelity error": 0.00033836
+         }
+      },
+      "14-22": {
+         "ECR": {
+            "Control": 14,
+            "Target": 22,
+            "Duration (s)": 4.48e-07,
+            "Fidelity(RB)": 0.91543,
+            "Fidelity error": 0.050579
+         }
+      },
+      "15-12": {
+         "ECR": {
+            "Control": 15,
+            "Target": 12,
+            "Duration (s)": 3.2e-07,
+            "Fidelity(RB)": 0.97843,
+            "Fidelity error": 0.0007128
+         }
+      },
+      "15-19": {
+         "ECR": {
+            "Control": 15,
+            "Target": 19,
+            "Duration (s)": 6.24e-07,
+            "Fidelity(RB)": 0.95391,
+            "Fidelity error": 0.0062467
+         }
+      },
+      "16-9": {
+         "ECR": {
+            "Control": 16,
+            "Target": 9,
+            "Duration (s)": 8.96e-07,
+            "Fidelity(RB)": 0.95813,
+            "Fidelity error": 0.0018894
+         }
+      },
+      "16-17": {
+         "ECR": {
+            "Control": 16,
+            "Target": 17,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.97978,
+            "Fidelity error": 0.00099753
+         }
+      },
+      "19-18": {
+         "ECR": {
+            "Control": 19,
+            "Target": 18,
+            "Duration (s)": 4e-07,
+            "Fidelity(RB)": 0.93538,
+            "Fidelity error": 0.018146
+         }
+      },
+      "19-20": {
+         "ECR": {
+            "Control": 19,
+            "Target": 20,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.97597,
+            "Fidelity error": 0.0021487
+         }
+      },
+      "21-20": {
+         "ECR": {
+            "Control": 21,
+            "Target": 20,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.98465,
+            "Fidelity error": 0.00039247
+         }
+      },
+      "23-22": {
+         "ECR": {
+            "Control": 23,
+            "Target": 22,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.91514,
+            "Fidelity error": 0.010567
+         }
+      },
+      "23-31": {
+         "ECR": {
+            "Control": 23,
+            "Target": 31,
+            "Duration (s)": 6.4e-07,
+            "Fidelity(RB)": 0.95285,
+            "Fidelity error": 0.001798
+         }
+      },
+      "24-21": {
+         "ECR": {
+            "Control": 24,
+            "Target": 21,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.98757,
+            "Fidelity error": 0.00073641
+         }
+      },
+      "24-30": {
+         "ECR": {
+            "Control": 24,
+            "Target": 30,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.97437,
+            "Fidelity error": 0.00081714
+         }
+      },
+      "25-17": {
+         "ECR": {
+            "Control": 25,
+            "Target": 17,
+            "Duration (s)": 3.52e-07,
+            "Fidelity(RB)": 0.98739,
+            "Fidelity error": 0.00065136
+         }
+      },
+      "25-26": {
+         "ECR": {
+            "Control": 25,
+            "Target": 26,
+            "Duration (s)": 4.16e-07,
+            "Fidelity(RB)": 0.9264,
+            "Fidelity error": 0.011555
+         }
+      },
+      "26-27": {
+         "ECR": {
+            "Control": 26,
+            "Target": 27,
+            "Duration (s)": 6.72e-07,
+            "Fidelity(RB)": 0.95761,
+            "Fidelity error": 0.0038905
+         }
+      },
+      "28-27": {
+         "ECR": {
+            "Control": 28,
+            "Target": 27,
+            "Duration (s)": 6.4e-07,
+            "Fidelity(RB)": 0.95228,
+            "Fidelity error": 0.0020668
+         }
+      },
+      "28-29": {
+         "ECR": {
+            "Control": 28,
+            "Target": 29,
+            "Duration (s)": 5.12e-07,
+            "Fidelity(RB)": 0.95817,
+            "Fidelity error": 0.00088299
+         }
+      },
+      "30-29": {
+         "ECR": {
+            "Control": 30,
+            "Target": 29,
+            "Duration (s)": 4.8e-07,
+            "Fidelity(RB)": 0.9804,
+            "Fidelity error": 0.00066868
+         }
+      },
+      "30-31": {
+         "ECR": {
+            "Control": 30,
+            "Target": 31,
+            "Duration (s)": 4.8e-07,
+            "Fidelity(RB)": 0.97257,
+            "Fidelity error": 0.0011919
+         }
+      },
+      "8-9": {
+         "ECR": {
+            "Control": 8,
+            "Target": 9,
+            "Duration (s)": 6.92e-07,
+            "Fidelity(RB)": 0.96466,
+            "Fidelity error": 0.0025065
+         }
+      }
+   }
+}

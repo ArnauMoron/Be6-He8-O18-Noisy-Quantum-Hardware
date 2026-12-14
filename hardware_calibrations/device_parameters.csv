@@ -1,0 +1,22 @@
+device,qubits,parameter,unit,median,std,n_days,run_dates
+IonQ Forte 1,36,1q_error_percent,%,0.02,0.0,15,2026-01-17
+IonQ Forte 1,36,2q_error_percent,%,0.44,0.1697,15,2026-01-17
+IonQ Forte 1,36,SPAM_error_percent,%,0.37,0.0133,15,2026-01-17
+IonQ Forte 1,36,T1,s,100.0,0.0,15,2026-01-17
+IonQ Forte 1,36,T2,s,1.0,0.0,15,2026-01-17
+IonQ Forte 1,36,1q_time,us,130.0,0.0,15,2026-01-17
+IonQ Forte 1,36,2q_time,us,970.0,0.0,15,2026-01-17
+IonQ Forte Enterprise 1,36,1q_error_percent,%,0.02,0.0058,23,2026-10-10 2026-10-11 2026-11-22
+IonQ Forte Enterprise 1,36,2q_error_percent,%,0.875,0.2243,26,2026-10-10 2026-10-11 2026-11-22
+IonQ Forte Enterprise 1,36,SPAM_error_percent,%,0.39,0.0319,22,2026-10-10 2026-10-11 2026-11-22
+IonQ Forte Enterprise 1,36,T1,s,188.0,0.0,26,2026-10-10 2026-10-11 2026-11-22
+IonQ Forte Enterprise 1,36,T2,s,0.95,0.0,26,2026-10-10 2026-10-11 2026-11-22
+IonQ Forte Enterprise 1,36,1q_time,us,63.0,0.0,26,2026-10-10 2026-10-11 2026-11-22
+IonQ Forte Enterprise 1,36,2q_time,us,650.0,0.0,26,2026-10-10 2026-10-11 2026-11-22
+Qmio,32,1q_error_percent,%,0.1945,0.0245,22,2026-01-28 2026-02-17
+Qmio,32,2q_error_percent,%,3.2515,0.2897,22,2026-01-28 2026-02-17
+Qmio,32,SPAM_error_percent,%,11.055,0.4896,22,2026-01-28 2026-02-17
+Qmio,32,T1,us,53.0588,2.2658,22,2026-01-28 2026-02-17
+Qmio,32,T2,us,69.314,6.2395,22,2026-01-28 2026-02-17
+Qmio,32,1q_time,ns,32.0,0.0,22,2026-01-28 2026-02-17
+Qmio,32,2q_time,ns,464.0,0.0,22,2026-01-28 2026-02-17
